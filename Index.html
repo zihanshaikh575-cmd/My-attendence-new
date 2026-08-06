@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Attendance & Salary</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>My Attendance & Salary</h1>
+
+    <div class="card">
+        <h2>Today's Attendance</h2>
+
+        <label>Check In</label>
+        <input type="time" id="checkIn">
+
+        <label>Check Out</label>
+        <input type="time" id="checkOut">
+
+        <button onclick="calculate()">Calculate Salary</button>
+    </div>
+
+    <div class="card">
+        <h2>Result</h2>
+
+        <p>Daily Salary :
+            <span id="salary">₹500</span>
+        </p>
+
+        <p>Overtime :
+            <span id="ot">₹0</span>
+        </p>
+
+        <p>Food Allowance :
+            <span id="food">₹0</span>
+        </p>
+
+        <h2>Total :
+            <span id="total">₹500</span>
+        </h2>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
